@@ -1,4 +1,4 @@
-# Red Tower Kit: private preview
+# Dome: private preview
 
 This page is password protected. Ask Vittorio Netti (contact@vittorionetti.com) for access.
 
